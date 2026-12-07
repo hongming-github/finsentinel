@@ -98,7 +98,7 @@
         <dependency>
             <groupId>org.springaicommunity</groupId>
             <artifactId>mcp-server-security</artifactId>
-            <version>0.1.14</version>
+            <version>0.1.15</version>
         </dependency>
         <!-- Regulation search cache, shared by every instance (ADR 0013). -->
         <dependency>
